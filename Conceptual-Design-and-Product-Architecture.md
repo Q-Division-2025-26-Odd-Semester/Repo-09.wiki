@@ -52,3 +52,6 @@
 ### 2.6.6 Concept 6
 ![WhatsApp Image 2025-10-17 at 10 17 53_c3233bd5](https://github.com/user-attachments/assets/c821b65b-f438-4d44-9859-997a49f28fba)
 
+## Pertinent Information Gathering 
+<img width="908" height="364" alt="Screenshot 2025-10-17 135527" src="https://github.com/user-attachments/assets/a2394e5b-4f73-4f77-8905-ecc72431b6f7" />
+
