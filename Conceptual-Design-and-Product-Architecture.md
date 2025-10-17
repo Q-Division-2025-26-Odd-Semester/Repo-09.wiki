@@ -50,3 +50,5 @@
 ![WhatsApp Image 2025-10-16 at 23 48 40_cfa5a167](https://github.com/user-attachments/assets/9beb49c4-1c5e-4e84-ad9a-91529cee7cd5)
 
 ### 2.6.6 Concept 6
+![WhatsApp Image 2025-10-17 at 10 17 53_c3233bd5](https://github.com/user-attachments/assets/c821b65b-f438-4d44-9859-997a49f28fba)
+
