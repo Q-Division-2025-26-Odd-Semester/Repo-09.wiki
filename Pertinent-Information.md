@@ -8,3 +8,9 @@
 | 4       | Electronics: Push Button, LCD Display<br>Mechanical: Springs, Slider Mechanism              | Manual + semi-automatic — button starts motor, springs help return crushing plate to original position.                                          | https://www.youtube.com/watch?v=G2R7E2XyzxU       |
 | 5       | Electronics: Stepper Motor, Microcontroller (e.g., ESP32)<br>Mechanical: Screw or Threaded Rod | Precision crushing control — stepper motor provides accurate, controlled force for crushing.                                                     | https://www.youtube.com/watch?v=Fj2pI8kH0a4       |
 | 6       | Electronics: Solenoid, Safety Interlock Switch<br>Mechanical: Pneumatic Cylinder, Valve     | High-speed pneumatic actuation — compressed air rapidly drives the cylinder for quick crushing; safety switch ensures operation only when safe.   | https://www.youtube.com/watch?v=R9oT7CqX2yE       |
+
+<img width="199" height="300" alt="image" src="https://github.com/user-attachments/assets/692e2b42-d7aa-42a5-a15a-827bab9ffb37" />
+https://www.youtube.com/shorts/xFUqb9CCyYI?
+
+<img width="825" height="440" alt="image" src="https://github.com/user-attachments/assets/c3b13c97-e491-430b-9d67-6d111357ad9b" />
+https://youtu.be/LRjPRzBeJQM
